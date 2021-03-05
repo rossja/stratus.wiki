@@ -6,6 +6,9 @@
     1. [Example Test](#example-test)
 1. [Accessing the Report](#report-access)
 1. [Cloud Configuration](#cloud-config)
+    1. [AWS](#aws-config)
+    1. [Google](#gcp-config)
+    1. [Azure](#az-config)
 
 <a name="overview" href="#"></a>
 
